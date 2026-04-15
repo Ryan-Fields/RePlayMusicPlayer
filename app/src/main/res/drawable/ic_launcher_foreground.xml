@@ -1,0 +1,99 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- CD Main Body (Large disk) -->
+    <path android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:type="sweep">
+                <item android:color="#33FFFF00" android:offset="0.0" />
+                <item android:color="#3300FF00" android:offset="0.2" />
+                <item android:color="#3300FFFF" android:offset="0.4" />
+                <item android:color="#330000FF" android:offset="0.6" />
+                <item android:color="#33FF00FF" android:offset="0.8" />
+                <item android:color="#33FFFF00" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Base Silver CD Color -->
+    <path
+        android:fillColor="#CCF5F5F5"
+        android:pathData="M54,54m-48,0a48,48 0,1 1,96 0a48,48 0,1 1,-96 0" />
+
+    <!-- Center Hub/Clear plastic area -->
+    <path
+        android:fillColor="#88FFFFFF"
+        android:pathData="M54,54m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+    <path
+        android:fillColor="#44000000"
+        android:pathData="M54,54m-16,0a16,16 0,1 1,32 0a16,16 0,1 1,-32 0" />
+
+    <!-- Center Hole -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M54,54m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+
+    <!-- "Handwritten" MIX Text -->
+    <!-- M -->
+    <path
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M35,35 L35,20 L45,30 L55,20 L55,35" />
+    <!-- I -->
+    <path
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M62,35 L62,24 M62,19 L62,20" />
+    <!-- X -->
+    <path
+        android:strokeColor="#FF000000"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M70,22 L82,35 M82,22 L70,35" />
+
+    <!-- Scribbles/Doodles -->
+    <path
+        android:strokeColor="#FF000000"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:pathData="M15,40 Q20,35 25,40 T35,40" />
+
+    <!-- Marker lines at bottom -->
+    <path
+        android:strokeColor="#44000000"
+        android:strokeWidth="0.8"
+        android:pathData="M25,65 H83 M25,75 H83 M35,85 H73" />
+
+    <!-- Handwritten track list simulation -->
+    <path
+        android:strokeColor="#AA000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M30,62 L40,63 M45,62 L55,64 M60,62 L75,63" />
+    <path
+        android:strokeColor="#AA000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M30,72 L50,73 M55,72 L78,74" />
+    <path
+        android:strokeColor="#AA000000"
+        android:strokeWidth="1.2"
+        android:strokeLineCap="round"
+        android:pathData="M40,82 L65,83" />
+
+    <!-- Specular Highlight (Shine) -->
+    <path
+        android:fillColor="#44FFFFFF"
+        android:pathData="M20,20 Q54,0 88,20 L80,28 Q54,12 28,28 Z" />
+
+</vector>
