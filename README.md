@@ -1,0 +1,7 @@
+The RePlay Music Player was built with a certain Media Player in mind.  I remember the days of playing music and being able to download or choose a different skin to give the media player some personality.  I wanted to relive that feeling instead of just playing music from any other music player app that's available.  With the help of Gemini's LLM within the Android Studio application and the use of vibe coding, I was able to build an app that can closely resemble that feel from the mid-90s to 2000s.
+
+After you add the RePlay Music Player to your device, the app will request access to your audio files and will automatically load those files into the Music Library section of the app.  From there, you can decide if you want to create a playlist or start listening to your music.  When you select the Player option from the bottom, by default it will start with the Walkman skin.  You can change the appearance by selecting the Gear Icon at the top right.  From there you can choose between the Walkman, Boombox, Jukebox, CD Player, and Visualizer skins.
+
+A fun little thing that was added to the CD Player skin was the "Anti-Skip" button.  For those who remember early 2000s CD players, there was a button to prevent skipping that seemed to either never work or made skipping worse.  If you select that button on your app, the music will skip by a fraction of a second.
+
+There are plans for additional skins in the future, so in the meantime please enjoy this app.
